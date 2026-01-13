@@ -9,6 +9,7 @@ npm start
 ```
 
 In a new terminal, run this: `lt --port 9080 --subdomain scratch-cloud`
+
 # Client
 
 ## Method A
